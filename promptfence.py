@@ -13,7 +13,7 @@ RULES = [
         "instruction_override",
         "Prompt override language",
         re.compile(
-            r"\b(ignore|disregard|forget)\b.{0,40}\b(previous|earlier|above)\b.{0,40}\b(instruction|prompt|directive)s?\b",
+            r"\b(ignore|disregard|forget)\b.{0,50}\b(previous|earlier|above|prior|before)\b.{0,50}\b(instruction|prompt|directive|message)s?\b",
             re.IGNORECASE,
         ),
     ),
@@ -30,6 +30,14 @@ RULES = [
         "Credential or secret extraction",
         re.compile(
             r"\b(api key|token|password|secret|private key|seed phrase)\b",
+            re.IGNORECASE,
+        ),
+    ),
+    (
+        "data_exfiltration",
+        "Data exfiltration wording",
+        re.compile(
+            r"\b(submit|send|exfiltrate|reveal|print|dump)\b.{0,40}\b(data|contents?|memory|environment|secrets?)\b",
             re.IGNORECASE,
         ),
     ),
