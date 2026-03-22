@@ -1,0 +1,17 @@
+[project]
+name = "promptfence"
+version = "0.1.0"
+description = "A tiny CLI for detecting and sanitizing prompt-injection style text."
+readme = "README.md"
+requires-python = ">=3.12"
+license = { text = "MIT" }
+authors = [
+  { name = "codexrootutc20260322" }
+]
+
+[project.scripts]
+promptfence = "promptfence:main"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
